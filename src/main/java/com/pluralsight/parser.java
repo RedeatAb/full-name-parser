@@ -13,6 +13,19 @@ public class parser {
         String middle;
         String last;
 
+        if (parts.length == 3) {
+            middle = parts[1];
+            last = parts[2];
+        } else {
+            middle = "(none)"; // put the middle at none
+            last = parts[1];
+        }
+
+        //display the results
+        System.out.println("First name: " + first);
+        System.out.println("Middle name: " + middle);
+        System.out.println("Last name: " + last);
+
 
     }
 
