@@ -6,6 +6,14 @@ public class parser {
 
         System.out.print("Please enter your name: ");
         String name = scanner.nextLine().trim();
+
+        String[] parts = name.split(" ");
+
+        String first = parts[0];   // first name is always the first piece
+        String middle;
+        String last;
+
+
     }
 
 }
